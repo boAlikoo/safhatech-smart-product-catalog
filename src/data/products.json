@@ -1,0 +1,894 @@
+[
+  {
+    "id": "iphone-16-pro-max",
+    "slug": "iphone-16-pro-max",
+    "categoryId": "smartphones",
+    "brandId": "apple",
+    "name": {
+      "en": "iPhone 16 Pro Max",
+      "ar": "آيفون 16 برو ماكس"
+    },
+    "summary": {
+      "en": "256 GB · Desert Titanium",
+      "ar": "٢٥٦ غيغابايت · تيتانيوم صحراوي"
+    },
+    "description": {
+      "en": "A 6.9-inch Super Retina XDR display, titanium enclosure and advanced Pro camera system.",
+      "ar": "شاشة سوبر ريتنا XDR مقاس ٦٫٩ بوصة وهيكل من التيتانيوم ونظام كاميرات برو متطور."
+    },
+    "price": 1199,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-25",
+    "images": [
+      "/images/products/iphone.webp",
+      "/images/products/iphoneSide.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Display",
+          "ar": "الشاشة"
+        },
+        "value": {
+          "en": "6.9-inch Super Retina XDR OLED",
+          "ar": "سوبر ريتنا XDR OLED مقاس ٦٫٩ بوصة"
+        }
+      },
+      {
+        "label": {
+          "en": "Processor",
+          "ar": "المعالج"
+        },
+        "value": {
+          "en": "Apple A18 Pro",
+          "ar": "آبل A18 برو"
+        }
+      },
+      {
+        "label": {
+          "en": "Camera",
+          "ar": "الكاميرا"
+        },
+        "value": {
+          "en": "48 MP Fusion camera",
+          "ar": "كاميرا فيوجن ٤٨ ميغابكسل"
+        }
+      },
+      {
+        "label": {
+          "en": "Connector",
+          "ar": "المنفذ"
+        },
+        "value": {
+          "en": "USB-C",
+          "ar": "USB-C"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "6.9″ Super Retina XDR",
+        "ar": "سوبر ريتنا XDR مقاس ٦٫٩ بوصة",
+        "icon": "Monitor"
+      },
+      {
+        "en": "48 MP Fusion camera",
+        "ar": "كاميرا فيوجن ٤٨ ميغابكسل",
+        "icon": "Camera"
+      },
+      {
+        "en": "A18 Pro chip",
+        "ar": "شريحة A18 Pro",
+        "icon": "Cpu"
+      },
+      {
+        "en": "USB-C charging",
+        "ar": "شحن USB-C",
+        "icon": "BatteryCharging"
+      }
+    ],
+    "options": [
+      {
+        "id": "color",
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "values": [
+          {
+            "id": "desert",
+            "label": {
+              "en": "Desert Titanium",
+              "ar": "تيتانيوم صحراوي"
+            },
+            "swatch": "#ceb39a"
+          },
+          {
+            "id": "natural",
+            "label": {
+              "en": "Natural Titanium",
+              "ar": "تيتانيوم طبيعي"
+            },
+            "swatch": "#aaa69d"
+          },
+          {
+            "id": "white",
+            "label": {
+              "en": "White Titanium",
+              "ar": "تيتانيوم أبيض"
+            },
+            "swatch": "#ebeae6"
+          },
+          {
+            "id": "black",
+            "label": {
+              "en": "Black Titanium",
+              "ar": "تيتانيوم أسود"
+            },
+            "swatch": "#333436"
+          }
+        ]
+      },
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage capacity",
+          "ar": "سعة التخزين"
+        },
+        "values": [
+          {
+            "id": "256gb",
+            "label": {
+              "en": "256 GB",
+              "ar": "٢٥٦ غيغابايت"
+            }
+          },
+          {
+            "id": "512gb",
+            "label": {
+              "en": "512 GB",
+              "ar": "٥١٢ غيغابايت"
+            }
+          },
+          {
+            "id": "1tb",
+            "label": {
+              "en": "1 TB",
+              "ar": "١ تيرابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "desert-256gb",
+        "options": {
+          "color": "desert",
+          "storage": "256gb"
+        },
+        "price": 1199,
+        "availability": "in-stock"
+      },
+      {
+        "id": "desert-512gb",
+        "options": {
+          "color": "desert",
+          "storage": "512gb"
+        },
+        "price": 1399,
+        "availability": "limited",
+        "image": "/images/products/iphoneSide.webp"
+      },
+      {
+        "id": "desert-1tb",
+        "options": {
+          "color": "desert",
+          "storage": "1tb"
+        },
+        "price": 1649,
+        "availability": "pre-order"
+      },
+      {
+        "id": "natural-256gb",
+        "options": {
+          "color": "natural",
+          "storage": "256gb"
+        },
+        "price": 1199,
+        "availability": "in-stock"
+      },
+      {
+        "id": "white-256gb",
+        "options": {
+          "color": "white",
+          "storage": "256gb"
+        },
+        "price": 1199,
+        "availability": "limited"
+      },
+      {
+        "id": "black-512gb",
+        "options": {
+          "color": "black",
+          "storage": "512gb"
+        },
+        "price": 1399,
+        "availability": "in-stock"
+      },
+      {
+        "id": "black-1tb",
+        "options": {
+          "color": "black",
+          "storage": "1tb"
+        },
+        "price": 1649,
+        "availability": "out-of-stock"
+      }
+    ],
+    "relatedIds": [
+      "airpods-pro-2",
+      "apple-watch-series-10",
+      "anker-nano-30w",
+      "apple-silicone-case"
+    ]
+  },
+  {
+    "id": "galaxy-s24-ultra",
+    "slug": "galaxy-s24-ultra",
+    "categoryId": "smartphones",
+    "brandId": "samsung",
+    "name": {
+      "en": "Samsung Galaxy S24 Ultra",
+      "ar": "سامسونغ غالاكسي S24 ألترا"
+    },
+    "summary": {
+      "en": "512 GB · Titanium Gray",
+      "ar": "٥١٢ غيغابايت · تيتانيوم رمادي"
+    },
+    "description": {
+      "en": "An expansive display, integrated S Pen and a titanium frame.",
+      "ar": "شاشة واسعة وقلم S Pen مدمج وإطار من التيتانيوم."
+    },
+    "price": 1049,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-24",
+    "images": [
+      "/images/products/galaxy.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "512 GB · Titanium Gray",
+          "ar": "٥١٢ غيغابايت · تيتانيوم رمادي"
+        }
+      }
+    ],
+    "storage": "512gb"
+  },
+  {
+    "id": "airpods-4",
+    "slug": "airpods-4",
+    "categoryId": "headphones",
+    "brandId": "apple",
+    "name": {
+      "en": "AirPods 4 with ANC",
+      "ar": "إيربودز 4 مع إلغاء الضوضاء"
+    },
+    "summary": {
+      "en": "USB-C · Active Noise Cancellation",
+      "ar": "USB-C · إلغاء الضوضاء النشط"
+    },
+    "description": {
+      "en": "Open-fit earbuds with active noise cancellation and a USB-C charging case.",
+      "ar": "سماعات بتصميم مفتوح مع إلغاء الضوضاء النشط وعلبة شحن USB-C."
+    },
+    "price": 179,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-23",
+    "images": [
+      "/images/products/airpods.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "USB-C · Active Noise Cancellation",
+          "ar": "USB-C · إلغاء الضوضاء النشط"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ipad-air-m2",
+    "slug": "ipad-air-m2",
+    "categoryId": "tablets",
+    "brandId": "apple",
+    "name": {
+      "en": "iPad Air M2 11″",
+      "ar": "آيباد إير M2 مقاس ١١ بوصة"
+    },
+    "summary": {
+      "en": "128 GB · Blue",
+      "ar": "١٢٨ غيغابايت · أزرق"
+    },
+    "description": {
+      "en": "An 11-inch iPad Air for everyday work, drawing and entertainment.",
+      "ar": "آيباد إير مقاس ١١ بوصة للعمل والرسم والترفيه."
+    },
+    "price": 599,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-22",
+    "images": [
+      "/images/products/tablet.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "128 GB · Blue",
+          "ar": "١٢٨ غيغابايت · أزرق"
+        }
+      }
+    ],
+    "storage": "128gb"
+  },
+  {
+    "id": "apple-watch-series-10",
+    "slug": "apple-watch-series-10",
+    "categoryId": "smartwatches",
+    "brandId": "apple",
+    "name": {
+      "en": "Apple Watch Series 10",
+      "ar": "آبل واتش سيريس 10"
+    },
+    "summary": {
+      "en": "42 mm · Jet Black",
+      "ar": "٤٢ مم · أسود لامع"
+    },
+    "description": {
+      "en": "A slim aluminum watch with an always-on display and activity tracking.",
+      "ar": "ساعة ألمنيوم رفيعة بشاشة تعمل دائماً وتتبع للنشاط."
+    },
+    "price": 399,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-21",
+    "images": [
+      "/images/products/watch.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "42 mm · Jet Black",
+          "ar": "٤٢ مم · أسود لامع"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-14-ultra",
+    "slug": "xiaomi-14-ultra",
+    "categoryId": "smartphones",
+    "brandId": "xiaomi",
+    "name": {
+      "en": "Xiaomi 14 Ultra",
+      "ar": "شاومي 14 ألترا"
+    },
+    "summary": {
+      "en": "512 GB · Black",
+      "ar": "٥١٢ غيغابايت · أسود"
+    },
+    "description": {
+      "en": "A flagship smartphone with a large circular camera array.",
+      "ar": "هاتف رائد بمجموعة كاميرات دائرية كبيرة."
+    },
+    "price": 920,
+    "availability": "limited",
+    "featured": true,
+    "arrivalDate": "2026-11-20",
+    "images": [
+      "/images/products/xiaomi.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "512 GB · Black",
+          "ar": "٥١٢ غيغابايت · أسود"
+        }
+      }
+    ],
+    "storage": "512gb"
+  },
+  {
+    "id": "anker-737",
+    "slug": "anker-737",
+    "categoryId": "power-banks",
+    "brandId": "anker",
+    "name": {
+      "en": "Anker 737 Power Bank",
+      "ar": "بطارية أنكر 737"
+    },
+    "summary": {
+      "en": "24,000 mAh · USB-C",
+      "ar": "٢٤٬٠٠٠ مللي أمبير ساعة · USB-C"
+    },
+    "description": {
+      "en": "A high-capacity power bank with a digital status display.",
+      "ar": "بطارية متنقلة بسعة كبيرة وشاشة رقمية للحالة."
+    },
+    "price": 119,
+    "originalPrice": 149,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-19",
+    "images": [
+      "/images/products/anker.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "24,000 mAh · USB-C",
+          "ar": "٢٤٬٠٠٠ مللي أمبير ساعة · USB-C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jbl-tune-720bt",
+    "slug": "jbl-tune-720bt",
+    "categoryId": "headphones",
+    "brandId": "jbl",
+    "name": {
+      "en": "JBL Tune 720BT",
+      "ar": "جي بي إل تون 720BT"
+    },
+    "summary": {
+      "en": "Wireless · Over-ear",
+      "ar": "لاسلكية · فوق الأذن"
+    },
+    "description": {
+      "en": "Foldable wireless headphones for everyday listening.",
+      "ar": "سماعات لاسلكية قابلة للطي للاستماع اليومي."
+    },
+    "price": 69,
+    "availability": "out-of-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-18",
+    "images": [
+      "/images/products/jbl.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "Wireless · Over-ear",
+          "ar": "لاسلكية · فوق الأذن"
+        }
+      }
+    ]
+  },
+  {
+    "id": "belkin-3-in-1",
+    "slug": "belkin-3-in-1",
+    "categoryId": "chargers",
+    "brandId": "belkin",
+    "name": {
+      "en": "Belkin 3-in-1 Wireless Charger",
+      "ar": "شاحن بيلكن لاسلكي ٣ في ١"
+    },
+    "summary": {
+      "en": "Magnetic charging stand",
+      "ar": "حامل شحن مغناطيسي"
+    },
+    "description": {
+      "en": "A desktop charging stand for a compatible phone, watch and earbuds case.",
+      "ar": "حامل شحن مكتبي لهاتف وساعة وعلبة سماعات متوافقة."
+    },
+    "price": 129,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-17",
+    "images": [
+      "/images/products/belkin.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "Magnetic charging stand",
+          "ar": "حامل شحن مغناطيسي"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iphone-15-pro",
+    "slug": "iphone-15-pro",
+    "categoryId": "smartphones",
+    "brandId": "apple",
+    "name": {
+      "en": "iPhone 15 Pro",
+      "ar": "آيفون 15 برو"
+    },
+    "summary": {
+      "en": "128 GB · Natural Titanium",
+      "ar": "١٢٨ غيغابايت · تيتانيوم طبيعي"
+    },
+    "description": {
+      "en": "A compact Pro iPhone with a titanium design and USB-C.",
+      "ar": "آيفون برو صغير الحجم بتصميم تيتانيوم ومنفذ USB-C."
+    },
+    "price": 999,
+    "originalPrice": 1099,
+    "availability": "limited",
+    "featured": false,
+    "arrivalDate": "2026-11-16",
+    "images": [
+      "/images/products/iphone15.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "128 GB · Natural Titanium",
+          "ar": "١٢٨ غيغابايت · تيتانيوم طبيعي"
+        }
+      }
+    ],
+    "storage": "128gb"
+  },
+  {
+    "id": "galaxy-s24",
+    "slug": "galaxy-s24",
+    "categoryId": "smartphones",
+    "brandId": "samsung",
+    "name": {
+      "en": "Samsung Galaxy S24",
+      "ar": "سامسونغ غالاكسي S24"
+    },
+    "summary": {
+      "en": "256 GB · Onyx Black",
+      "ar": "٢٥٦ غيغابايت · أسود"
+    },
+    "description": {
+      "en": "A compact Galaxy phone with an AMOLED display.",
+      "ar": "هاتف غالاكسي صغير الحجم بشاشة أموليد."
+    },
+    "price": 799,
+    "originalPrice": 899,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-15",
+    "images": [
+      "/images/products/galaxy24.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "256 GB · Onyx Black",
+          "ar": "٢٥٦ غيغابايت · أسود"
+        }
+      }
+    ],
+    "storage": "256gb"
+  },
+  {
+    "id": "airpods-pro-2",
+    "slug": "airpods-pro-2",
+    "categoryId": "headphones",
+    "brandId": "apple",
+    "name": {
+      "en": "Apple AirPods Pro 2",
+      "ar": "آبل إيربودز برو 2"
+    },
+    "summary": {
+      "en": "USB-C case · Silicone tips",
+      "ar": "علبة USB-C · أطراف سيليكون"
+    },
+    "description": {
+      "en": "In-ear earbuds with active noise cancellation and silicone tips.",
+      "ar": "سماعات داخل الأذن بإلغاء الضوضاء النشط وأطراف سيليكون."
+    },
+    "price": 219,
+    "originalPrice": 239,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-14",
+    "images": [
+      "/images/products/airpro.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "USB-C case · Silicone tips",
+          "ar": "علبة USB-C · أطراف سيليكون"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anker-nano-30w",
+    "slug": "anker-nano-30w",
+    "categoryId": "chargers",
+    "brandId": "anker",
+    "name": {
+      "en": "Anker Nano USB-C Charger",
+      "ar": "شاحن أنكر نانو USB-C"
+    },
+    "summary": {
+      "en": "30 W · EU plug",
+      "ar": "٣٠ واط · قابس أوروبي"
+    },
+    "description": {
+      "en": "A compact USB-C wall charger for daily use.",
+      "ar": "شاحن حائط USB-C صغير للاستخدام اليومي."
+    },
+    "price": 25,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-13",
+    "images": [
+      "/images/products/charger.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "30 W · EU plug",
+          "ar": "٣٠ واط · قابس أوروبي"
+        }
+      }
+    ],
+    "options": [
+      {
+        "id": "wattage",
+        "label": {
+          "en": "Wattage",
+          "ar": "القدرة"
+        },
+        "values": [
+          {
+            "id": "30w",
+            "label": {
+              "en": "30 W",
+              "ar": "٣٠ واط"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "30w",
+        "options": {
+          "wattage": "30w"
+        },
+        "price": 25,
+        "availability": "in-stock"
+      }
+    ]
+  },
+  {
+    "id": "apple-silicone-case",
+    "slug": "apple-silicone-case",
+    "categoryId": "accessories",
+    "brandId": "apple",
+    "name": {
+      "en": "Apple Silicone Case with MagSafe",
+      "ar": "غطاء آبل سيليكون مع ماج سيف"
+    },
+    "summary": {
+      "en": "Burgundy · MagSafe",
+      "ar": "عنابي · ماج سيف"
+    },
+    "description": {
+      "en": "A soft silicone case with magnetic accessory support.",
+      "ar": "غطاء سيليكون ناعم يدعم الإكسسوارات المغناطيسية."
+    },
+    "price": 49,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-12",
+    "images": [
+      "/images/products/case.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "Burgundy · MagSafe",
+          "ar": "عنابي · ماج سيف"
+        }
+      }
+    ],
+    "options": [
+      {
+        "id": "model",
+        "label": {
+          "en": "Compatible model",
+          "ar": "الطراز المتوافق"
+        },
+        "values": [
+          {
+            "id": "16pro",
+            "label": {
+              "en": "iPhone 16 Pro Max",
+              "ar": "آيفون 16 برو ماكس"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "16pro",
+        "options": {
+          "model": "16pro"
+        },
+        "price": 49,
+        "availability": "in-stock"
+      }
+    ]
+  },
+  {
+    "id": "belkin-braided-cable",
+    "slug": "belkin-braided-cable",
+    "categoryId": "chargers",
+    "brandId": "belkin",
+    "name": {
+      "en": "Belkin Braided USB-C Cable",
+      "ar": "كابل بيلكن USB-C مجدول"
+    },
+    "summary": {
+      "en": "USB-C to USB-C · 1 m",
+      "ar": "USB-C إلى USB-C · متر واحد"
+    },
+    "description": {
+      "en": "A braided cable for compatible USB-C charging and data transfer.",
+      "ar": "كابل مجدول للشحن ونقل البيانات عبر USB-C."
+    },
+    "price": null,
+    "availability": "pre-order",
+    "featured": false,
+    "arrivalDate": "2026-11-11",
+    "images": [
+      "/images/products/cable.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "USB-C to USB-C · 1 m",
+          "ar": "USB-C إلى USB-C · متر واحد"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anker-pocket",
+    "slug": "anker-pocket",
+    "categoryId": "power-banks",
+    "brandId": "anker",
+    "name": {
+      "en": "Anker Pocket Power Bank",
+      "ar": "بطارية أنكر صغيرة"
+    },
+    "summary": {
+      "en": "10,000 mAh · USB-C",
+      "ar": "١٠٬٠٠٠ مللي أمبير ساعة · USB-C"
+    },
+    "description": {
+      "en": "A compact travel battery for everyday top-ups.",
+      "ar": "بطارية سفر صغيرة لإعادة الشحن خلال اليوم."
+    },
+    "price": 39,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-10",
+    "images": [
+      "/images/products/portable.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "10,000 mAh · USB-C",
+          "ar": "١٠٬٠٠٠ مللي أمبير ساعة · USB-C"
+        }
+      }
+    ]
+  },
+  {
+    "id": "galaxy-buds3-pro",
+    "slug": "galaxy-buds3-pro",
+    "categoryId": "headphones",
+    "brandId": "samsung",
+    "name": {
+      "en": "Samsung Galaxy Buds3 Pro",
+      "ar": "سامسونغ غالاكسي بادز 3 برو"
+    },
+    "summary": {
+      "en": "In-ear · Charging case",
+      "ar": "داخل الأذن · علبة شحن"
+    },
+    "description": {
+      "en": "Wireless in-ear earbuds with a compact carry case.",
+      "ar": "سماعات لاسلكية داخل الأذن مع علبة صغيرة."
+    },
+    "price": null,
+    "availability": "pre-order",
+    "featured": false,
+    "arrivalDate": "2026-11-09",
+    "images": [
+      "/images/products/buds.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Configuration",
+          "ar": "المواصفات"
+        },
+        "value": {
+          "en": "In-ear · Charging case",
+          "ar": "داخل الأذن · علبة شحن"
+        }
+      }
+    ]
+  }
+]

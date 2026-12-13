@@ -1,0 +1,44 @@
+[
+  {
+    "id": "apple",
+    "name": {
+      "en": "Apple",
+      "ar": "آبل"
+    }
+  },
+  {
+    "id": "samsung",
+    "name": {
+      "en": "Samsung",
+      "ar": "سامسونغ"
+    }
+  },
+  {
+    "id": "xiaomi",
+    "name": {
+      "en": "Xiaomi",
+      "ar": "شاومي"
+    }
+  },
+  {
+    "id": "anker",
+    "name": {
+      "en": "Anker",
+      "ar": "أنكر"
+    }
+  },
+  {
+    "id": "jbl",
+    "name": {
+      "en": "JBL",
+      "ar": "جي بي إل"
+    }
+  },
+  {
+    "id": "belkin",
+    "name": {
+      "en": "Belkin",
+      "ar": "بيلكن"
+    }
+  }
+]

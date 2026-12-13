@@ -1,0 +1,58 @@
+[
+  {
+    "id": "smartphones",
+    "name": {
+      "en": "Smartphones",
+      "ar": "هواتف ذكية"
+    },
+    "icon": "Smartphone"
+  },
+  {
+    "id": "tablets",
+    "name": {
+      "en": "Tablets",
+      "ar": "أجهزة لوحية"
+    },
+    "icon": "Tablet"
+  },
+  {
+    "id": "headphones",
+    "name": {
+      "en": "Headphones",
+      "ar": "سماعات"
+    },
+    "icon": "Headphones"
+  },
+  {
+    "id": "smartwatches",
+    "name": {
+      "en": "Smartwatches",
+      "ar": "ساعات ذكية"
+    },
+    "icon": "Watch"
+  },
+  {
+    "id": "accessories",
+    "name": {
+      "en": "Accessories",
+      "ar": "إكسسوارات"
+    },
+    "icon": "Cable"
+  },
+  {
+    "id": "chargers",
+    "name": {
+      "en": "Chargers & Cables",
+      "ar": "شواحن وكابلات"
+    },
+    "icon": "Plug"
+  },
+  {
+    "id": "power-banks",
+    "name": {
+      "en": "Power Banks",
+      "ar": "بطاريات متنقلة"
+    },
+    "icon": "BatteryCharging"
+  }
+]

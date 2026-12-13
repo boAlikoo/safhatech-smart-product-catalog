@@ -1,0 +1,76 @@
+{
+  "id": "tarek-cell",
+  "name": {
+    "en": "Tarek Cell",
+    "ar": "طارق سيل"
+  },
+  "location": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "address": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "logo": "/images/branding/mark.svg",
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "hours": [
+    [],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ],
+    [
+      {
+        "opens": "09:00",
+        "closes": "20:30"
+      }
+    ]
+  ],
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": "",
+    "email": ""
+  },
+  "metadata": {
+    "title": {
+      "en": "Tarek Cell | Electronics Catalog",
+      "ar": "طارق سيل | كتالوج الإلكترونيات"
+    },
+    "description": {
+      "en": "Browse phones, tablets and accessories in the Tarek Cell demonstration catalog.",
+      "ar": "تصفّح الهواتف والأجهزة اللوحية والإكسسوارات في كتالوج طارق سيل التجريبي."
+    }
+  },
+  "delivery": null,
+  "warranty": null
+}
