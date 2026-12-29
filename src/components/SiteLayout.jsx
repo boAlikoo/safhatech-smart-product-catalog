@@ -37,12 +37,12 @@ export function Header({ shop, query, setQuery, submitSearch, status }) {
       <form className="search-box" role="search" onSubmit={(event) => { event.preventDefault(); submitSearch(); }}><input type="search" aria-label={t.search} placeholder={t.search} value={query} onChange={(event) => setQuery(event.target.value)} /><button type="submit" aria-label={t.search}><Search size={18} aria-hidden="true" /></button></form>
       <nav className="header-actions" aria-label={t.support}>
         {shop.features.favorites && <button className="icon-button header-icon" type="button" onClick={() => shop.openPanel('favorites')} aria-label={t.favorites + ' (' + shop.favorites.length + ')'}>
-          <Heart size={20} aria-hidden="true" />{shop.favorites.length > 0 && <span className="counter">{shop.favorites.length}</span>}
+          <Heart size={20} aria-hidden="true" />{shop.favorites.length > 0 && <span className="counter" key={shop.favorites.length}>{shop.favorites.length}</span>}
           <span className="action-label">{t.favorites}</span>
         </button>}
         {shop.features.inquiry && <>
           <button className="icon-button header-icon" type="button" onClick={() => shop.openPanel('cart')} aria-label={t.cart + ' (' + shop.cartCount + ')'}>
-            <ShoppingCart size={20} aria-hidden="true" />{shop.cartCount > 0 && <span className="counter">{shop.cartCount}</span>}
+            <ShoppingCart size={20} aria-hidden="true" />{shop.cartCount > 0 && <span className="counter" key={shop.cartCount}>{shop.cartCount}</span>}
             {shop.knownSubtotal > 0 && <bdi className="action-label">{shop.price(shop.knownSubtotal)}</bdi>}
           </button>
           <button className="button primary header-inquiry" type="button" onClick={() => shop.openPanel('cart')} aria-label={t.submit}>

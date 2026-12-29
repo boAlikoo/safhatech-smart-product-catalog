@@ -21,6 +21,7 @@ Run `npm run validate`, `npm test`, and `npm run lint` before handover. Use `npm
 - LocalStorage keys use `safhatech:<client-id>:catalog:v1`. Only product and variant IDs, quantities, favorites, and preferences are saved. On reload, removed IDs and unavailable variant combinations are discarded and prices are recalculated.
 - `src/utils/` contains filtering, money formatting, variant selection, storage, and Beirut-time hours. Inquiry cart entries merge by product and variant. Unknown prices are kept separate from the known-price estimate.
 - WhatsApp inquiries are generated as text. The demo provides a copyable preview. A live client can configure its verified number to enable an encoded WhatsApp draft. The visitor chooses whether to send it.
+- `src/index.css` holds the visual design. Its "Product-stage layer" adds the hero spotlight, lifting product cards, favourite and counter pops, the drawer and photo transitions, and scroll reveals. `src/hooks/useReveal.js` drives the reveals. Visitors who prefer reduced motion get a static page.
 - `scripts/validate.js` checks IDs, relationships, asset paths, translations, prices, hours, contact URLs, and variant combinations. `tests/` uses Node’s built-in test runner.
 
 ## Stack

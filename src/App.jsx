@@ -14,6 +14,7 @@ import ar from './locales/ar.json';
 import { catalogParams, formatPrice, translate } from './utils/catalog.js';
 import { inquiryMessage, readPreferences, resolveEntry, restoreCart, restoreFavorites, savePreferences, subtotal, updateCart, whatsappLink } from './utils/inquiry.js';
 import { storeStatus } from './utils/hours.js';
+import { useReveal } from './hooks/useReveal.js';
 
 function getInitialState() {
   const saved = readPreferences(business.id);
@@ -45,6 +46,8 @@ export default function App() {
   const label = (value) => translate(value, language);
   const rows = cart.map((entry) => resolveEntry(products, entry)).filter(Boolean);
   const status = storeStatus(business.hours, business.timezone, now);
+
+  useReveal(location.pathname + language);
 
   useEffect(() => {
     savePreferences(business.id, preferences);

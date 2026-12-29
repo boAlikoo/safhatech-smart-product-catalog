@@ -9,6 +9,7 @@ import settings from '../data/settings.json';
 import { Dialog, Photo } from '../components/Common.jsx';
 import ProductCard from '../components/ProductCard.jsx';
 import { discount, displayPrice, emptyFilters, filterProducts } from '../utils/catalog.js';
+import { useReveal } from '../hooks/useReveal.js';
 
 const icons = { BatteryCharging, Cable, Headphones, Plug, Smartphone, Tablet, Watch };
 const availability = ['in-stock', 'limited', 'pre-order', 'out-of-stock'];
@@ -64,6 +65,8 @@ export default function Catalog({ shop, query }) {
   const count = filters.brands.length + filters.storage.length + filters.availability.length +
     Number(filters.min !== '' || filters.max !== '') + Number(Boolean(category));
   const firstCategories = [{ id: '', name: null }, ...categories];
+  // Re-scan for scroll reveals whenever the visible product list changes.
+  useReveal(limitKey + pageSize + list);
 
   function change(key, value) {
     setLocal((current) => ({ ...current, [key]: value }));
@@ -110,10 +113,10 @@ export default function Catalog({ shop, query }) {
     <div className="shell catalog-content" id="products-list">
       {promotions.length > 0 && <section className="offers" aria-labelledby="offers-title">
         <h2 id="offers-title">{t.offers}</h2>
-        <div className="offers-list" tabIndex={0} role="group" aria-labelledby="offers-title">{promotions.map((offer) => {
+        <div className="offers-list" tabIndex={0} role="group" aria-labelledby="offers-title">{promotions.map((offer, index) => {
           const name = shop.label(offer.name);
           const price = displayPrice(offer);
-          return <Link key={offer.id} className="offer" to={'/products/' + offer.slug}>
+          return <Link key={offer.id} className="offer" to={'/products/' + offer.slug} data-reveal style={{ '--i': index }}>
             <Photo src={offer.images[0]} alt={name} /><span className="offer-copy"><span className="sale-tag">{t.save} <bdi>{shop.price(discount(price, offer.originalPrice))}</bdi></span>
               <strong>{name}</strong><span className="offer-prices"><del><bdi>{shop.price(offer.originalPrice)}</bdi></del> <strong><bdi>{shop.price(price)}</bdi></strong></span>
             </span>
@@ -121,7 +124,7 @@ export default function Catalog({ shop, query }) {
         })}</div>
       </section>}
       <div className="catalog-layout">
-        <aside className="filter-sidebar"><Filters shop={shop} filters={filters} change={change} clear={() => clear()} /></aside>
+        <aside className="filter-sidebar" data-reveal><Filters shop={shop} filters={filters} change={change} clear={() => clear()} /></aside>
         <section aria-labelledby="results-title" className="results">
           <div className="results-bar">
             <h2 id="results-title" tabIndex={-1} aria-live="polite">{matches.length} {t.products}</h2>
@@ -136,8 +139,8 @@ export default function Catalog({ shop, query }) {
           </div>
           {!!chips.length && <div className="filter-chips">{chips.map((chip) =>
             <button type="button" key={chip.key} onClick={chip.clear} aria-label={t.remove + ': ' + chip.text}>{chip.text}<X size={12} aria-hidden="true" /></button>)}</div>}
-          {matches.length ? <div className={'product-grid' + (list ? ' list-view' : '')}>{matches.slice(0, pageSize).map((product) =>
-            <ProductCard product={product} key={product.id} shop={shop} />)}</div> :
+          {matches.length ? <div className={'product-grid' + (list ? ' list-view' : '')}>{matches.slice(0, pageSize).map((product, index) =>
+            <ProductCard product={product} key={product.id} shop={shop} index={index} />)}</div> :
             <div className="empty-state"><h3>{t.empty}</h3><p>{t.emptyHint}</p><button type="button" className="button primary" onClick={() => clear()}>{t.clear}</button></div>}
           {matches.length > pageSize && <div className="load-more"><button type="button" className="button secondary"
             onClick={() => setLimit({ key: limitKey, count: pageSize + settings.pageSize })}>{t.more}</button></div>}

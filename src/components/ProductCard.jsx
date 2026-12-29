@@ -3,7 +3,7 @@ import { MessageCircle } from 'lucide-react';
 import { Availability, Favorite, Photo } from './Common.jsx';
 import { defaultVariant, displayPrice, discount } from '../utils/catalog.js';
 
-export default function ProductCard({ product, shop }) {
+export default function ProductCard({ product, shop, index = 0 }) {
   const { t } = shop;
   const name = shop.label(product.name);
   const price = displayPrice(product);
@@ -11,7 +11,7 @@ export default function ProductCard({ product, shop }) {
   const url = '/products/' + product.slug;
   const hasChoices = Boolean(product.variants?.length);
   const reduction = discount(price, product.originalPrice);
-  return <article className="product-card">
+  return <article className="product-card" data-reveal style={{ '--i': index % 3 }}>
     <div className="product-media">
       <Link to={url} aria-label={name}><Photo src={product.images[0]} alt={name} /></Link>
       <Favorite product={product} shop={shop} />

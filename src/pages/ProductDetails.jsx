@@ -108,15 +108,15 @@ function Details({ product, shop }) {
         </div>}
       </div>
     </div>
-    <div className="spec-panel">
+    <div className="spec-panel" data-reveal>
       <section><h2>{t.specs}</h2>
         {product.specifications?.length > 0 && <dl>{product.specifications.map(({ label, value }) =>
           <div key={label.en}><dt>{shop.label(label)}</dt><dd>{shop.label(value)}</dd></div>)}</dl>}
         <h3>{t.description}</h3><p>{shop.label(product.description)}</p>
       </section>
     </div>
-    {!!related.length && <section className="related"><h2>{t.related}</h2><div className="related-list">{related.map((item) =>
-      <article className="related-item" key={item.id}><Link to={'/products/' + item.slug}><Photo src={item.images[0]} alt={shop.label(item.name)} />
+    {!!related.length && <section className="related"><h2>{t.related}</h2><div className="related-list">{related.map((item, index) =>
+      <article className="related-item" key={item.id} data-reveal style={{ '--i': index }}><Link to={'/products/' + item.slug}><Photo src={item.images[0]} alt={shop.label(item.name)} />
         <span>{shop.label(item.name)}<strong>{displayPrice(item) === null ? t.ask : <bdi>{shop.price(displayPrice(item))}</bdi>}</strong></span></Link>
         <Favorite product={item} shop={shop} />
       </article>)}</div></section>}
